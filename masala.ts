@@ -246,3 +246,138 @@
 // console.log("Buyurtma summasi: $" + order.totalPrice);
 
 // order.updateStatus("To'landi");
+
+
+
+
+
+
+
+// Universitet tizimi
+
+// class Person {
+//     name: string
+//     age: number
+
+//     constructor(name: string, age: number) {
+//         this.name = name
+//         this.age = age
+//     }
+
+//     get getInfo(): string {
+//         return `Ism: ${this.name}, Yosh: ${this.age}`
+//     }
+// }
+
+// class Student extends Person {
+//     studentId: string
+//     subjects: string[]
+
+//     constructor(name: string, age: number, studentId: string) {
+//         super(name, age)
+//         this.studentId = studentId
+//         this.subjects = []
+//     }
+
+//     addSubject(subject: string): void {
+//         this.subjects.push(subject)
+//     }
+
+//     get getInfo(): string {
+//         return `Talaba ismi: ${this.name}, Talab yoshi: ${this.age}, Talab ID raqami: ${this.studentId}, Fanlari: ${this.subjects}`
+//     }
+// }
+
+// class Teacher extends Person {
+//     salary: number
+//     subjects: string[]
+
+//     constructor(name: string, age: number, salary: number) {
+//         super(name, age)
+//         this.salary = salary
+//         this.subjects = []
+//     }
+
+//     addSubject(subject: string): void {
+//         this.subjects.push(subject)
+//     }
+
+//     get getInfo(): string {
+//         return `Oqituvchi: ${this.name}, Yoshi: ${this.age}, Maoshi: ${this.salary}$, Fanlari: ${this.subjects}`
+//     }
+// }
+
+// class Course {
+//     name: string
+//     teacher: Teacher | null
+//     students: Student[]
+
+//     constructor(name: string) {
+//         this.name = name
+//         this.teacher = null
+//         this.students = []
+//     }
+
+//     addStudent(student: Student): void {
+//         const isAviaviable = this.students.includes(student)
+
+//         if(isAviaviable) {
+//             console.log(`Xatolik ${student.name} allaqachon oqimoqda`)
+//             return
+//         }
+
+//         this.students.push(student)
+//         console.log(`${student.name} guruhga qoshildi`)
+//     }
+
+//     removeStudnt(studentId: string, student: Student): void {
+//         this.students = this.students.filter(s => s.studentId !== studentId)
+//         console.log(`${student.name} ismi talaba ochirildi`)
+//     }
+
+//     setTeacher(teacher: Teacher): void {
+//         this.teacher = teacher
+//         console.log("Oqituvchi tayinlandi")
+//     }
+
+//     get getStudents(): void {
+//         console.log("----------Barcha talabalar----------")
+//         for(let student of this.students) {
+//             console.log(student.getInfo)
+//         }
+//     }
+
+//     get getCourseInfo(): void {
+//         console.log("--- Kurs haqida malumot ---")
+//         console.log(`Kurs: ${this.name}`)
+//         console.log(`Oqituvchi: ${this.teacher ? this.teacher.name : "Hali tayinlanmagan"}`)
+//         console.log(`Talabalar soni: ${this.students.length} ta`)
+//     }
+// }
+
+// const student1 = new Student("Jasur", 20, "S101")
+// student1.addSubject("JavaScript")
+// student1.addSubject("React")
+
+// const student2 = new Student("Madina", 19, "S102")
+// student2.addSubject("JavaScript")
+
+// const teacher = new Teacher("Sardor", 35, 1500)
+// teacher.addSubject("JavaScript")
+
+// const course = new Course("Web Dasturlash")
+
+// course.setTeacher(teacher)
+
+// course.addStudent(student1)
+// course.addStudent(student2)
+
+// course.addStudent(student1)
+
+// course.getCourseInfo
+// course.getStudents
+
+
+
+
+
